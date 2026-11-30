@@ -20,6 +20,9 @@
     "versions/v4/manuscript/anticoherence-note/verify.py": "8ddaa3f20d0ae4deabe7351c212c08ff7cc4b93ae04de277ff3ed42b244490b1",
     "versions/v4/paper.json": "24bdbb57a13f48a9b4d2a130b3eea2596f73664e19ec775bd68ba70180c0d448",
     "versions/v4/paper.pdf": "3d7598ee5a99a29ff963e4e4cbb6588a4709258edd552feb4707deb731027c42",
+    "versions/v4/publication/paper.json": "5d7a81cecb55ade1eb505914aead1efaa77462d16117318315b2d3e3b9bfabac",
+    "versions/v4/publication/paper.pdf": "3d7598ee5a99a29ff963e4e4cbb6588a4709258edd552feb4707deb731027c42",
+    "versions/v4/publication/source.archive": "3348000be59f47cf185efbb70419f585656f0bd3a2a9746f7fa173b0a4f4cc52",
     "versions/v4/source.archive": "3348000be59f47cf185efbb70419f585656f0bd3a2a9746f7fa173b0a4f4cc52"
   },
   "source_commit": "ca44f700259330ce76bf58cff0b1dbe2cc7aa98b",
